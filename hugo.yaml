@@ -31,6 +31,11 @@ menu:
       name: "Documentation"
       pageRef: "/docs"
       weight: 2
+    - identifier: tauric-tyche
+      name: "Tauric Tyche"
+      pageRef: "/docs/tauric-tyche"
+      weight: 21
+      parent: docs
     - identifier: ict
       name: "ICT Infrastructure"
       pageRef: "/blog/ict-infrastructure"
