@@ -36,16 +36,6 @@ menu:
       pageRef: "/docs/tauric-tyche"
       weight: 21
       parent: docs
-    - identifier: learn-python
-      name: "Learn Python"
-      pageRef: "/docs/learn-python"
-      weight: 22
-      parent: docs
-    - identifier: mit-finance
-      name: "Finance 15.401"
-      pageRef: "/docs/finance"
-      weight: 23
-      parent: docs
     - identifier: ict
       name: "ICT Infrastructure"
       pageRef: "/blog/ict-infrastructure"
