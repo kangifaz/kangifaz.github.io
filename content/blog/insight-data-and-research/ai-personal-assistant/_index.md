@@ -38,8 +38,8 @@ Meta    : I'd be happy to help you manage your task list. I'll keep track of you
 To get started, your task list is currently empty. What tasks would you like to add? Youcan tell me a task, and I'll add it to your list.
 ```
 > **Me** : First please maintain my task list with format as below Datetime created task - target date time close - task name
->  - datetime - task update progress 1
->  - datetime - task update progress 2
+> - datetime - task update progress 1
+> - datetime - task update progress 2
 
 ```
  Meta : I'll maintain your task list in the format you specified. Here is the initial task list:

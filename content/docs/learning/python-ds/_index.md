@@ -3,14 +3,13 @@ title: "Python & Data Science"
 description: "Kurikulum Python dan Data Science dari Nol sampai Mahir — dalam Bahasa Indonesia"
 ---
 
-# 🐍 Python & *Data Science*
+# Python & *Data Science*
 
 > *Python adalah bahasa yang ramah untuk pemula — tapi sangat powerful untuk profesional.*
 
 Kurikulum ini membantumu menguasai **Python** dari nol, lalu mengaplikasikannya dalam ***Data Science*** — pengolahan data, visualisasi, hingga *machine learning*.
 
 ## Level 1: Python Dasar (Week 1–4)
-
 | Minggu | Topik | Apa yang Kamu Pelajari |
 |--------|-------|------------------------|
 | 1 | **Pengenalan Python** | Variabel, tipe data (*string*, *int*, *float*, *boolean*), operasi dasar, `print()` |
@@ -19,14 +18,12 @@ Kurikulum ini membantumu menguasai **Python** dari nol, lalu mengaplikasikannya 
 | 4 | **Function & Module** | Membuat fungsi, parameter, *return value*, import module, pip |
 
 ## Level 2: Python Menengah (Week 5–6)
-
 | Minggu | Topik | Apa yang Kamu Pelajari |
 |--------|-------|------------------------|
 | 5 | **File Handling** | Baca/tulis file `.txt`, `.csv`, `.json`; *exception handling* (`try`/`except`) |
 | 6 | **OOP Dasar** | *Class*, *object*, *method*, *inheritance* — konsep dasar *Object-Oriented Programming* |
 
 ## Level 3: Data Science Tools (Week 7–9)
-
 | Minggu | Topik | Apa yang Kamu Pelajari |
 |--------|-------|------------------------|
 | 7 | **NumPy** | *Array*, *indexing*, *slicing*, operasi matematika vektorisasi |
@@ -34,14 +31,12 @@ Kurikulum ini membantumu menguasai **Python** dari nol, lalu mengaplikasikannya 
 | 9 | **Visualisasi** | Matplotlib & Seaborn — *line chart*, *bar chart*, *scatter plot*, *heatmap* |
 
 ## Level 4: Data Science Praktik (Week 10–11)
-
 | Minggu | Topik | Apa yang Kamu Pelajari |
 |--------|-------|------------------------|
 | 10 | **Web Scraping & API** | Ambil data dari website dengan BeautifulSoup; gunakan API publik dengan `requests` |
 | 11 | **Statistik dengan Python** | Korelasi, regresi sederhana, uji hipotesis dengan SciPy |
 
 ## Level 5: Machine Learning (Week 12–13)
-
 | Minggu | Topik | Apa yang Kamu Pelajari |
 |--------|-------|------------------------|
 | 12 | **ML Dasar** | *Supervised learning*, regresi linear, *decision tree*, *train/test split* dengan Scikit-learn |
@@ -49,7 +44,7 @@ Kurikulum ini membantumu menguasai **Python** dari nol, lalu mengaplikasikannya 
 
 ---
 
-## 🛠️ Tools yang Digunakan
+## Tools yang Digunakan
 
 | Tool | Fungsi |
 |------|--------|
@@ -62,7 +57,7 @@ Kurikulum ini membantumu menguasai **Python** dari nol, lalu mengaplikasikannya 
 
 ---
 
-## 💡 Tips Belajar Python
+## Tips Belajar Python
 
 1. **Jangan hanya baca — ketik kode!** Praktik langsung adalah cara terbaik
 2. **Mulai dari yang kecil** — jangan langsung ke *machine learning*
@@ -71,4 +66,4 @@ Kurikulum ini membantumu menguasai **Python** dari nol, lalu mengaplikasikannya 
 
 ---
 
-*Python adalah pintu masuk ke dunia data. Kuasainya, dan kamu bisa menjawab pertanyaan apa pun dengan data.* 🐍
+*Python adalah pintu masuk ke dunia data. Kuasainya, dan kamu bisa menjawab pertanyaan apa pun dengan data.* 

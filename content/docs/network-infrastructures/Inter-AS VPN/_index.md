@@ -11,32 +11,32 @@ Welcome to the Inter-AS VPN documentation. Inter-AS VPN solutions allow VPN conn
 ## Key Topics Covered
 
 - **Introduction to Inter-AS VPN:**
-  - Understanding Inter-AS VPN
-  - Applications and Use Cases
-  - Comparison with Traditional VPN Solutions
+ - Understanding Inter-AS VPN
+ - Applications and Use Cases
+ - Comparison with Traditional VPN Solutions
 
 - **Inter-AS VPN Options:**
-  - **Option A (Back-to-Back VRF):**
-    - Concept and Use Cases
-    - Configuration Examples
+ - **Option A (Back-to-Back VRF):**
+ - Concept and Use Cases
+ - Configuration Examples
 
-  - **Option B (ASBR-to-ASBR):**
-    - Detailed Operation and Route Exchange
-    - Practical Configuration Scenarios
+ - **Option B (ASBR-to-ASBR):**
+ - Detailed Operation and Route Exchange
+ - Practical Configuration Scenarios
 
-  - **Option C (End-to-End MPLS):**
-    - Comprehensive Explanation and Advantages
-    - Configuration and Implementation Examples
+ - **Option C (End-to-End MPLS):**
+ - Comprehensive Explanation and Advantages
+ - Configuration and Implementation Examples
 
 - **Advanced Topics and Scenarios:**
-  - Route Filtering and Route Reflectors
-  - Inter-AS VPN Security Considerations
-  - Managing Complexity and Ensuring Scalability
+ - Route Filtering and Route Reflectors
+ - Inter-AS VPN Security Considerations
+ - Managing Complexity and Ensuring Scalability
 
 - **Troubleshooting and Best Practices:**
-  - Common Issues in Inter-AS VPN Configurations
-  - Troubleshooting Techniques and Tools
-  - Recommended Practices for Robust and Efficient Deployment
+ - Common Issues in Inter-AS VPN Configurations
+ - Troubleshooting Techniques and Tools
+ - Recommended Practices for Robust and Efficient Deployment
 
 ---
 

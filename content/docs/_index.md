@@ -21,20 +21,20 @@ As a finance enthusiast with a robust background in ICT infrastructure, telecomm
 This documentation is organized into sections based on general themes and project areas. Below are some of the key topics you can explore:
 
 - **Technical Documentation**:
-  - Notes and insights from ICT infrastructure and IT projects.
-  - Experiences with networking, virtualization, and server management.
+ - Notes and insights from ICT infrastructure and IT projects.
+ - Experiences with networking, virtualization, and server management.
 
 - **Finance Exploration**:
-  - Personal approaches to learning and applying finance concepts.
-  - Integration of IT tools for financial analysis and decision-making.
+ - Personal approaches to learning and applying finance concepts.
+ - Integration of IT tools for financial analysis and decision-making.
 
 - **Data and Analysis**:
-  - Examples of data handling, processing, and visualization techniques.
-  - Notes on building pipelines and managing datasets.
+ - Examples of data handling, processing, and visualization techniques.
+ - Notes on building pipelines and managing datasets.
 
 - **Open Collaboration**:
-  - Ideas, challenges, and opportunities for collaborative projects.
-  - Sharing tools, resources, and methodologies for mutual learning.
+ - Ideas, challenges, and opportunities for collaborative projects.
+ - Sharing tools, resources, and methodologies for mutual learning.
 
 ## How to Navigate This Documentation
 

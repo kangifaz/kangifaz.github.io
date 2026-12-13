@@ -6,7 +6,7 @@ weight: 3
 ---
 ## Summary Roadmap
 
-| Level        | Topics Covered                                     |
+| Level | Topics Covered |
 |-------------|-----------------------------------------------------|
 | Level 1: Fundamentals | Syntax, Variables, Loops, Functions |
 | Level 2: Intermediate | OOP, Exception Handling, File Handling |

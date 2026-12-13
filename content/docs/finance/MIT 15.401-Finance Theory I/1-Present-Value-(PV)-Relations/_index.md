@@ -26,7 +26,7 @@ Dari perspektif bisnis, aset dapat dipandang sebagai _urutan arus kas_ (_sequenc
 Asset_t ≡ {CF_t, CF_t+1, CF_t+2, …}
 ```
 
-🔹 **Penjelasan:** Ini berarti bahwa nilai suatu aset dapat direpresentasikan sebagai serangkaian arus kas (_cashflows_) yang dihasilkannya dari waktu ke waktu.
+ **Penjelasan:** Ini berarti bahwa nilai suatu aset dapat direpresentasikan sebagai serangkaian arus kas (_cashflows_) yang dihasilkannya dari waktu ke waktu.
 
 #### **Contoh Aset Sebagai Cashflows**
 Beberapa contoh bagaimana aset menghasilkan arus kas dalam kehidupan nyata:
@@ -53,7 +53,7 @@ Di mana:
 - \( r \) = tingkat diskonto (_discount rate_)
 - \( t \) = periode waktu
 
-🔹 **Penjelasan:** Semakin jauh arus kas di masa depan, semakin kecil nilai sekarangnya karena uang memiliki nilai waktu (_time value of money_).
+ **Penjelasan:** Semakin jauh arus kas di masa depan, semakin kecil nilai sekarangnya karena uang memiliki nilai waktu (_time value of money_).
 
 ---
 
@@ -65,7 +65,7 @@ Contoh sederhana:
 - Jika Anda memiliki Rp1.000.000 hari ini dan menaruhnya di deposito dengan bunga 5% per tahun, maka dalam setahun akan menjadi Rp1.050.000.
 - Namun, jika Anda baru menerima Rp1.000.000 setahun lagi, nilainya akan lebih kecil dari Rp1.050.000 jika dibandingkan dengan skenario pertama.
 
-🔹 **Kesimpulan:** Uang sekarang lebih bernilai dibandingkan uang yang sama di masa depan karena dapat diinvestasikan untuk menghasilkan keuntungan.
+ **Kesimpulan:** Uang sekarang lebih bernilai dibandingkan uang yang sama di masa depan karena dapat diinvestasikan untuk menghasilkan keuntungan.
 
 ---
 
@@ -78,9 +78,9 @@ Untuk menilai suatu aset, kita harus melihat aliran arus kasnya sepanjang waktu.
 Value \ of \ Asset_t ≡ V_t(CF_t, CF_{t+1}, CF_{t+2}, ...)
 \]
 
-💡 **Selalu Buat Timeline Untuk Memvisualisasikan Timing Arus Kas!**
+ **Selalu Buat Timeline Untuk Memvisualisasikan Timing Arus Kas!**
 
-🔹 **Penjelasan:**
+ **Penjelasan:**
 - Setiap aset memiliki arus kas yang tersebar dalam rentang waktu tertentu.
 - Dengan menggambar garis waktu (_timeline_), kita bisa lebih mudah memahami kapan arus kas akan diterima.
 - Misalnya, pembayaran dividen tahunan dari saham dapat dipetakan dalam bentuk arus kas yang diterima setiap tahun.
@@ -100,7 +100,7 @@ Di mana:
 - \( C \) = arus kas per periode
 - \( r \) = tingkat diskonto
 
-🔹 **Penjelasan:** Model ini sering digunakan untuk menilai aset yang menghasilkan pendapatan tetap dalam jangka waktu tak terbatas, seperti obligasi dengan bunga tetap atau dana abadi (_endowments_).
+ **Penjelasan:** Model ini sering digunakan untuk menilai aset yang menghasilkan pendapatan tetap dalam jangka waktu tak terbatas, seperti obligasi dengan bunga tetap atau dana abadi (_endowments_).
 
 ---
 
@@ -113,7 +113,7 @@ _Annuity_ adalah serangkaian arus kas tetap yang berlangsung untuk jangka waktu 
 PV = C \times \left( 1 - \frac{1}{(1+r)^t} \right) \div r
 \]
 
-🔹 **Penjelasan:** 
+ **Penjelasan:** 
 - Berbeda dengan perpetuity, annuity memiliki periode terbatas.
 - Contoh penggunaan annuity adalah pinjaman rumah, di mana pembayaran dilakukan secara tetap selama beberapa tahun.
 
@@ -128,7 +128,7 @@ _Komponding_ adalah proses di mana bunga yang diperoleh diinvestasikan kembali u
 FV = PV (1 + r)^t
 \]
 
-🔹 **Penjelasan:** Semakin sering bunga dikapitalisasi, semakin besar pertumbuhannya. Inilah alasan mengapa investasi jangka panjang bisa menghasilkan keuntungan besar.
+ **Penjelasan:** Semakin sering bunga dikapitalisasi, semakin besar pertumbuhannya. Inilah alasan mengapa investasi jangka panjang bisa menghasilkan keuntungan besar.
 
 ---
 
@@ -141,7 +141,7 @@ Inflasi adalah kenaikan harga barang dan jasa secara umum dalam suatu perekonomi
 Real Rate = \frac{1 + Nominal Rate}{1 + Inflation Rate} - 1
 \]
 
-🔹 **Penjelasan:** Jika inflasi lebih tinggi dari tingkat bunga tabungan, maka nilai riil tabungan Anda sebenarnya berkurang.
+ **Penjelasan:** Jika inflasi lebih tinggi dari tingkat bunga tabungan, maka nilai riil tabungan Anda sebenarnya berkurang.
 
 ---
 
@@ -150,7 +150,7 @@ Real Rate = \frac{1 + Nominal Rate}{1 + Inflation Rate} - 1
 
 ---
 
-💡 **Kesimpulan:**
+ **Kesimpulan:**
 - Aset dapat direpresentasikan sebagai serangkaian arus kas.
 - Nilai waktu dari uang menentukan bagaimana kita menilai arus kas di masa depan.
 - Perpetuity dan annuity adalah contoh pola arus kas yang sering digunakan dalam keuangan.

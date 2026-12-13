@@ -16,11 +16,11 @@ Daily analysis regenerated every Sunday night. Latest PDF and reports on GitHub.
 
 ### Repository
 
-👉 [github.com/kangifaz/tyche_project](https://github.com/kangifaz/tyche_project)
+ [github.com/kangifaz/tyche_project](https://github.com/kangifaz/tyche_project)
 
 ### Web Dashboard
 
-👉 [http://10.10.10.11:8080/](http://10.10.10.11:8080/)
+ [http://10.10.10.11:8080/](http://10.10.10.11:8080/)
 
 ---
 

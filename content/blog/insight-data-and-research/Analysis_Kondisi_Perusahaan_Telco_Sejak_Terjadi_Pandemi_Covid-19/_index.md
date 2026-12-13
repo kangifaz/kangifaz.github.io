@@ -226,19 +226,19 @@ Call:
 lm(formula = formula, data = data)
 
 Residuals:
- Min   1Q   Median   3Q  Max 
--0.94131 -0.38093 -0.07458  0.26364  1.50635 
+ Min 1Q Median 3Q Max 
+-0.94131 -0.38093 -0.07458 0.26364 1.50635 
 
 Coefficients:
  Estimate Std. Error t value Pr(>|t|)   
-(Intercept) 1.018e+00  3.626e-01   2.807  0.00664 **
-USDIDR  4.330e-05  2.795e-05   1.549  0.12645   
+(Intercept) 1.018e+00 3.626e-01 2.807 0.00664 **
+USDIDR 4.330e-05 2.795e-05 1.549 0.12645   
 ---
-Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Signif. codes: 0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 
 Residual standard error: 0.5412 on 63 degrees of freedom
-Multiple R-squared:  0.03668,	Adjusted R-squared:  0.02139 
-F-statistic: 2.399 on 1 and 63 DF,  p-value: 0.1264
+Multiple R-squared: 0.03668,	Adjusted R-squared: 0.02139 
+F-statistic: 2.399 on 1 and 63 DF, p-value: 0.1264
 
 Penjelasan :
 

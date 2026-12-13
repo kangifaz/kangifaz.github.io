@@ -27,8 +27,8 @@ This blog highlights content that revolves around my research in ICT, which is m
 The following projects showcase the documentation and repositories I’ve built along the way. Feel free to explore and dive deeper into my work!
 
 {{< cards cols="2" >}}
-  {{< card link="https://kangifaz.com/docs/" title="Documentation" image="/img/docs.webp" description="Explore my technical documentation and guides." >}}
-  {{< card link="https://github.com/kangifaz/repo/tree/main" title="Data and Repository" image="/img/repo.webp" description="Access my data sets and code repositories." >}}
+ {{< card link="https://kangifaz.com/docs/" title="Documentation" image="/img/docs.webp" description="Explore my technical documentation and guides." >}}
+ {{< card link="https://github.com/kangifaz/repo/tree/main" title="Data and Repository" image="/img/repo.webp" description="Access my data sets and code repositories." >}}
 {{< /cards >}}
 
 ## Alexa Blog
@@ -36,8 +36,8 @@ The following projects showcase the documentation and repositories I’ve built 
 This blog is where I share my thoughts, experiences, and insights gained from my journey. From exploring ICT and infrastructure to diving into data research, each post reflects my passion for learning and sharing knowledge.
 
 {{< cards cols="2" >}}
-  {{< card link="https://kangifaz.com/blog/ict-infrastructure/" title="ICT and Infrastructure" image="/img/ict-infra.webp" description="Insights into ICT projects and infrastructure setups." >}}
-  {{< card link="https://kangifaz.com/blog/insight-data-and-research/" title="Insight Data and Research" image="/img/rnd.webp" description="Dive into my latest research and data analysis projects." >}}
+ {{< card link="https://kangifaz.com/blog/ict-infrastructure/" title="ICT and Infrastructure" image="/img/ict-infra.webp" description="Insights into ICT projects and infrastructure setups." >}}
+ {{< card link="https://kangifaz.com/blog/insight-data-and-research/" title="Insight Data and Research" image="/img/rnd.webp" description="Dive into my latest research and data analysis projects." >}}
 {{< /cards >}}
 
 ---

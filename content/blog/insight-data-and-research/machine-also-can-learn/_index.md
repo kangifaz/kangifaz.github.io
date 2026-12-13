@@ -67,16 +67,16 @@ Exploratory Data Analysis (EDA) is **one of the most important steps in data sci
 
 #### **EDA Process:**
 1. **Visualization of Historical Prices**  
-   - A time-series plot was generated to observe the long-term trend of BBCA stock prices.
-   - It revealed a general upward trend but with fluctuations due to market conditions.
+ - A time-series plot was generated to observe the long-term trend of BBCA stock prices.
+ - It revealed a general upward trend but with fluctuations due to market conditions.
 
 2. **Correlation Analysis**  
-   - A heatmap of financial indicators was created to identify relationships between variables.
-   - Understanding which financial metrics correlate with stock prices can help improve forecasting models.
+ - A heatmap of financial indicators was created to identify relationships between variables.
+ - Understanding which financial metrics correlate with stock prices can help improve forecasting models.
 
 3. **Handling Missing Data**  
-   - Any missing values were carefully handled to ensure model reliability.
-   - If missing values were found in financial reports, interpolation or forward-filling was applied.
+ - Any missing values were carefully handled to ensure model reliability.
+ - If missing values were found in financial reports, interpolation or forward-filling was applied.
 
 ---
 
@@ -86,21 +86,21 @@ LSTM (**Long Short-Term Memory**) is a **special type of Recurrent Neural Networ
 
 #### **How We Used LSTM**
 1. **Creating Input Sequences**  
-   - A **sliding window approach** was used, where the model learns from the **last 60 days of stock prices** to predict the next day's price.
+ - A **sliding window approach** was used, where the model learns from the **last 60 days of stock prices** to predict the next day's price.
 
 2. **Building the LSTM Model**  
-   - **Two LSTM layers** were added to capture time-series dependencies.
-   - **Dropout layers** were included to prevent overfitting.
-   - A **Dense output layer** was used for final price predictions.
+ - **Two LSTM layers** were added to capture time-series dependencies.
+ - **Dropout layers** were included to prevent overfitting.
+ - A **Dense output layer** was used for final price predictions.
 
 3. **Training and Testing**  
-   - The dataset was split into **80% training data and 20% testing data**.
-   - The model was trained using **Adam optimizer** and **Mean Squared Error (MSE) loss function**.
+ - The dataset was split into **80% training data and 20% testing data**.
+ - The model was trained using **Adam optimizer** and **Mean Squared Error (MSE) loss function**.
 
 #### **Advantages of LSTM**
-✅ **Handles long-term dependencies** in stock price movements.  
-✅ **Adapts to non-linear patterns**, making it more suitable for financial forecasting.  
-✅ **Learns patterns without requiring explicit feature engineering**.  
+ **Handles long-term dependencies** in stock price movements.  
+ **Adapts to non-linear patterns**, making it more suitable for financial forecasting.  
+ **Learns patterns without requiring explicit feature engineering**.  
 
 ---
 
@@ -110,19 +110,19 @@ ARIMA (**AutoRegressive Integrated Moving Average**) is a **time-series forecast
 
 #### **How We Used ARIMA**
 1. **Model Selection**  
-   - We analyzed the **Autocorrelation Function (ACF)** and **Partial Autocorrelation Function (PACF)** plots.
-   - The best order was determined as **(5,1,0)**, meaning:
-     - *p = 5*: The past 5 values influence future predictions.
-     - *d = 1*: The data was differenced once to remove trends.
-     - *q = 0*: No moving average component was used.
+ - We analyzed the **Autocorrelation Function (ACF)** and **Partial Autocorrelation Function (PACF)** plots.
+ - The best order was determined as **(5,1,0)**, meaning:
+ - *p = 5*: The past 5 values influence future predictions.
+ - *d = 1*: The data was differenced once to remove trends.
+ - *q = 0*: No moving average component was used.
 
 2. **Training and Forecasting**  
-   - ARIMA was trained on **historical stock prices** and forecasted the **next 2 years**.
+ - ARIMA was trained on **historical stock prices** and forecasted the **next 2 years**.
 
 #### **Advantages of ARIMA**
-✅ **Interpretable and efficient** for short-term forecasting.  
-✅ **Works well on stationary time-series data**.  
-✅ **A widely used method in econometrics and finance**.  
+ **Interpretable and efficient** for short-term forecasting.  
+ **Works well on stationary time-series data**.  
+ **A widely used method in econometrics and finance**.  
 
 ---
 
@@ -143,14 +143,14 @@ Since LSTM and ARIMA have **different strengths**, I combined them into an **ens
 
 ### **4.6. Results and Insights**
 #### **1. LSTM Performance on Test Data**
-📌 **Comparison of Actual vs. Predicted Prices (Test Set)**  
+ **Comparison of Actual vs. Predicted Prices (Test Set)**  
 ![alt text](img/image-2.png)
 
 - The **LSTM model closely followed actual stock prices**, with some deviations.
 - Predictions were **smoother than actual prices**, meaning it captured trends but missed short-term volatility.
 
 #### **2. 2-Year Forecast Comparison**
-📌 **Forecasting the Next 2 Years**  
+ **Forecasting the Next 2 Years**  
 ![alt text](img/image-1.png)
 
 - **ARIMA Prediction (Red Line)**: A flat trend, showing it struggles with capturing recent price volatility.
@@ -169,27 +169,27 @@ Since LSTM and ARIMA have **different strengths**, I combined them into an **ens
 ---
 
 ### **4.8. Limitations and Disclaimer**
-🛑 **Disclaimer:**  
-🚨 **This study is purely for research and educational purposes.**  
-📉 **It is NOT financial advice and should NOT be used for trading or investment decisions.**  
+ **Disclaimer:**  
+ **This study is purely for research and educational purposes.**  
+ **It is NOT financial advice and should NOT be used for trading or investment decisions.**  
 
 #### **Limitations of This Experiment**
 - **External factors like economic policies, global events, and investor sentiment are not considered**.
 - **The model was trained only on past price movements**, without fundamental analysis.
 - **Predictions may not reflect actual future movements** due to the unpredictable nature of financial markets.
 
-💡 **This research is intended to explore machine learning applications in stock forecasting and inspire future improvements.**
+ **This research is intended to explore machine learning applications in stock forecasting and inspire future improvements.**
 
 ---
 
 ### **4.9. Future Improvements**
-- 📌 **Integrate fundamental analysis** (revenue, earnings, interest rates).
-- 📌 **Experiment with hybrid models** (LSTM + ARIMA + XGBoost).
-- 📌 **Use sentiment analysis on news and social media**.
-- 📌 **Test alternative deep learning architectures** (GRU, Transformer models).
+- **Integrate fundamental analysis** (revenue, earnings, interest rates).
+- **Experiment with hybrid models** (LSTM + ARIMA + XGBoost).
+- **Use sentiment analysis on news and social media**.
+- **Test alternative deep learning architectures** (GRU, Transformer models).
 
-🔍 **This study shows how AI and ML can be applied in stock forecasting, but financial markets remain highly unpredictable.**  
-🚀 **Further research and model improvements are necessary for practical use!**  
+ **This study shows how AI and ML can be applied in stock forecasting, but financial markets remain highly unpredictable.**  
+ **Further research and model improvements are necessary for practical use!**  
 
 ### **5. Conclusion**
 In my [recent project](https://github.com/kangifaz/repo/blob/main/machine-also-can-learn/Machine%20Also%20Can%20Learn.ipynb), `I explored how AI can learn from large amounts of data` by attempting to predict stock prices using models like LSTM. `This experiment highlighted AI’s impressive capabilities` but also underscored `challenges` such as `high energy consumption`, the need for `specialized hardware`, and `concerns about accuracy`. Moreover, `ethical issues`, including potential legal and moral implications, remain significant hurdles in AI development.

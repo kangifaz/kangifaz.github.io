@@ -117,7 +117,7 @@ Indonesia is making significant strides in IT load capacity, aligning closely wi
 
 #### Market Size: A Rising Digital Economy
 
-Indonesia’s data center market size tells a compelling story of growth. `By 2025, the market is expected to reach $675 million, which is 26.88% of Japan’s market size and an amazing 172.23% of the Philippines’ total`. By 2030, Indonesia’s market size will grow to $1.88 billion, improving to 37.91% of Japan’s total     while maintaining its strong lead over the Philippines at 162.50%.   Within the Asia Pacific, `Indonesia’s contribution to the total market size grows modestly to 4.67%,` emphasizing its rising significance.
+Indonesia’s data center market size tells a compelling story of growth. `By 2025, the market is expected to reach $675 million, which is 26.88% of Japan’s market size and an amazing 172.23% of the Philippines’ total`. By 2030, Indonesia’s market size will grow to $1.88 billion, improving to 37.91% of Japan’s total while maintaining its strong lead over the Philippines at 162.50%. Within the Asia Pacific, `Indonesia’s contribution to the total market size grows modestly to 4.67%,` emphasizing its rising significance.
 
 #### Market Volume: Expanding at Full Speed
 

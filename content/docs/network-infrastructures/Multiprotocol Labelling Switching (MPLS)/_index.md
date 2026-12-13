@@ -11,29 +11,29 @@ Welcome to the Multiprotocol Label Switching (MPLS) documentation. MPLS is a wid
 ## Key Topics Covered
 
 - **MPLS Basics:**
-  - What is MPLS?
-  - MPLS Label Format and Label Stack
-  - MPLS Operation and Label Switching
+ - What is MPLS?
+ - MPLS Label Format and Label Stack
+ - MPLS Operation and Label Switching
 
 - **MPLS Architecture and Components:**
-  - Label Edge Router (LER) and Label Switch Router (LSR)
-  - Forwarding Equivalence Class (FEC)
-  - Label Distribution Protocol (LDP)
+ - Label Edge Router (LER) and Label Switch Router (LSR)
+ - Forwarding Equivalence Class (FEC)
+ - Label Distribution Protocol (LDP)
 
 - **Practical MPLS Configurations:**
-  - MPLS Basic Configuration
-  - Label Distribution and Label Retention Modes
-  - MPLS Troubleshooting Commands and Tools
+ - MPLS Basic Configuration
+ - Label Distribution and Label Retention Modes
+ - MPLS Troubleshooting Commands and Tools
 
 - **Advanced MPLS Applications:**
-  - MPLS Virtual Private Networks (VPNs)
-  - MPLS Traffic Engineering (TE)
-  - MPLS Quality of Service (QoS)
+ - MPLS Virtual Private Networks (VPNs)
+ - MPLS Traffic Engineering (TE)
+ - MPLS Quality of Service (QoS)
 
 - **Optimizing MPLS Networks:**
-  - MPLS Traffic Engineering Tunnels
-  - Fast Reroute and MPLS Resiliency
-  - MPLS Network Management and Optimization
+ - MPLS Traffic Engineering Tunnels
+ - Fast Reroute and MPLS Resiliency
+ - MPLS Network Management and Optimization
 
 ---
 

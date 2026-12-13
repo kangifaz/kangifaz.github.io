@@ -47,7 +47,7 @@ The internet received by internal home also filtered from the firewall, so we st
 ![alt text](img/image-3.png)
  
 Figure 4 Phisical and Logical Design
-The power usage also monitored every day. And the results is average power on around 52W. so Is big different if we compare to proper server in data center 52W vs 1600W. And It’s also count  Average consume 1.06 KWH and monthly power usage is around 32 KWh. With Price Power consume per KWH in Indonesia is 1.444 IDR, we consume per month average 46K IDR. This is so far if we compare but if we see the scale this is reasonable. 
+The power usage also monitored every day. And the results is average power on around 52W. so Is big different if we compare to proper server in data center 52W vs 1600W. And It’s also count Average consume 1.06 KWH and monthly power usage is around 32 KWh. With Price Power consume per KWH in Indonesia is 1.444 IDR, we consume per month average 46K IDR. This is so far if we compare but if we see the scale this is reasonable. 
 
 ![alt text](img/image-4.png)
 

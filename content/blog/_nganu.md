@@ -4,11 +4,11 @@
 
 An accomplished Technical Director and Network Specialist with over five years of experience in the telecommunications industry. Proven expertise in IP network design, digital transformation, and team leadership. Certified Juniper Networks Certified Professional Service Provider (JNCIP-SP). Passionate about network architecture, automation, and data-driven decision-making.
 
-📍 South Jakarta, Indonesia  
-📧 [ifazfachrul@gmail.com](mailto:ifazfachrul@gmail.com)  
-🌐 [kangifaz.com](https://kangifaz.com)  
-🔗 [LinkedIn](https://linkedin.com/in/ifazfh) | [GitHub](https://github.com/kangifaz)  
-📞 +62 878-0406-0592  
+ South Jakarta, Indonesia  
+ [ifazfachrul@gmail.com](mailto:ifazfachrul@gmail.com)  
+ [kangifaz.com](https://kangifaz.com)  
+ [LinkedIn](https://linkedin.com/in/ifazfh) | [GitHub](https://github.com/kangifaz)  
+ +62 878-0406-0592  
 
 ---
 

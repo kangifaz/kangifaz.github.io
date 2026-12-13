@@ -216,7 +216,7 @@ Last 3 pages viewed: ['/cart', '/home', '/products']
 
 ---
 
-## Key Takeaways
+## Cheat sheet
 
 | Data Structure | Best For | Performance Benefit |
 |---|---|---|
@@ -226,11 +226,7 @@ Last 3 pages viewed: ['/cart', '/home', '/products']
 | `deque` | Queues, sliding windows | O(1) append/pop from both ends |
 | `OrderedDict` | Ordered caches, LRU | `move_to_end()`, `popitem()` |
 
-The beauty of the `collections` module is that it's **already there** — no `pip install` required. It's part of Python's standard library, battle-tested, and optimized in C under the hood.
-
-Next time you find yourself writing verbose boilerplate for counting, grouping, or managing ordered data, take a moment to check if `collections` already has a tool for the job. You might be surprised how much cleaner your code becomes.
-
-Happy coding! 🐍
+The whole module is already there, no `pip install`, and the hot paths are written in C. So before writing another counting loop or grouping dict, check `collections` first.
 
 ---
 

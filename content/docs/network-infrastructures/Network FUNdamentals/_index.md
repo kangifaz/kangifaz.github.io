@@ -11,29 +11,29 @@ Welcome to the Network FUNdamentals section! This comprehensive guide covers fou
 ## Key Topics Covered
 
 - **Networking Basics:**
-  - Understanding Networks
-  - LAN, WAN, and MAN
-  - Network Devices: Routers, Switches, Firewalls
+ - Understanding Networks
+ - LAN, WAN, and MAN
+ - Network Devices: Routers, Switches, Firewalls
 
 - **IP Addressing and Subnetting:**
-  - IPv4 vs. IPv6
-  - Subnet Masks and CIDR Notation
-  - Subnetting Examples and Exercises
+ - IPv4 vs. IPv6
+ - Subnet Masks and CIDR Notation
+ - Subnetting Examples and Exercises
 
 - **OSI and TCP/IP Models:**
-  - Overview of OSI Model Layers
-  - Detailed Explanation of TCP/IP Layers
-  - Practical Applications and Differences
+ - Overview of OSI Model Layers
+ - Detailed Explanation of TCP/IP Layers
+ - Practical Applications and Differences
 
 - **Network Protocols:**
-  - Essential Protocols (TCP, UDP, ICMP)
-  - ARP and DNS Basics
-  - DHCP Configuration and Management
+ - Essential Protocols (TCP, UDP, ICMP)
+ - ARP and DNS Basics
+ - DHCP Configuration and Management
 
 - **Fundamental Network Principles:**
-  - Data Encapsulation and Packet Flow
-  - Broadcast, Multicast, and Unicast Communication
-  - Collision Domains and Broadcast Domains
+ - Data Encapsulation and Packet Flow
+ - Broadcast, Multicast, and Unicast Communication
+ - Collision Domains and Broadcast Domains
 
 ---
 
@@ -52,29 +52,29 @@ Welcome to the Network FUNdamentals section! This comprehensive guide covers fou
 ## Key Topics Covered
 
 - **Networking Basics:**
-  - Understanding Networks
-  - LAN, WAN, and MAN
-  - Network Devices: Routers, Switches, Firewalls
+ - Understanding Networks
+ - LAN, WAN, and MAN
+ - Network Devices: Routers, Switches, Firewalls
 
 - **IP Addressing and Subnetting:**
-  - IPv4 vs. IPv6
-  - Subnet Masks and CIDR Notation
-  - Subnetting Examples and Exercises
+ - IPv4 vs. IPv6
+ - Subnet Masks and CIDR Notation
+ - Subnetting Examples and Exercises
 
 - **OSI and TCP/IP Models:**
-  - Overview of OSI Model Layers
-  - Detailed Explanation of TCP/IP Layers
-  - Practical Applications and Differences
+ - Overview of OSI Model Layers
+ - Detailed Explanation of TCP/IP Layers
+ - Practical Applications and Differences
 
 - **Network Protocols:**
-  - Essential Protocols (TCP, UDP, ICMP)
-  - ARP and DNS Basics
-  - DHCP Configuration and Management
+ - Essential Protocols (TCP, UDP, ICMP)
+ - ARP and DNS Basics
+ - DHCP Configuration and Management
 
 - **Fundamental Network Principles:**
-  - Data Encapsulation and Packet Flow
-  - Broadcast, Multicast, and Unicast Communication
-  - Collision Domains and Broadcast Domains
+ - Data Encapsulation and Packet Flow
+ - Broadcast, Multicast, and Unicast Communication
+ - Collision Domains and Broadcast Domains
 
 ---
 

@@ -11,30 +11,30 @@ Welcome to the Border Gateway Protocol (BGP) section. As the protocol driving in
 ## Key Topics Covered
 
 - **Introduction to BGP:**
-  - Understanding BGP and Its Role in Internet Routing
-  - Differences between IGP and EGP
-  - Autonomous Systems and AS Numbers
+ - Understanding BGP and Its Role in Internet Routing
+ - Differences between IGP and EGP
+ - Autonomous Systems and AS Numbers
 
 - **BGP Operation and Attributes:**
-  - Path Attributes (AS_PATH, NEXT_HOP, MED, Local Preference)
-  - Route Selection Criteria
-  - Path Vector Protocol Mechanism
+ - Path Attributes (AS_PATH, NEXT_HOP, MED, Local Preference)
+ - Route Selection Criteria
+ - Path Vector Protocol Mechanism
 
 - **Configuring BGP:**
-  - Basic BGP Configuration
-  - eBGP and iBGP Differences and Configurations
-  - BGP Neighbor Establishment
-  - Route Aggregation and Filtering
+ - Basic BGP Configuration
+ - eBGP and iBGP Differences and Configurations
+ - BGP Neighbor Establishment
+ - Route Aggregation and Filtering
 
 - **Advanced BGP Features:**
-  - Route Reflectors and Confederations
-  - Multiprotocol BGP (MP-BGP)
-  - BGP Communities and Route Policies
+ - Route Reflectors and Confederations
+ - Multiprotocol BGP (MP-BGP)
+ - BGP Communities and Route Policies
 
 - **BGP Troubleshooting and Optimization:**
-  - Common Issues and Debugging Techniques
-  - Best Practices for Stability and Scalability
-  - Optimizing BGP Convergence and Performance
+ - Common Issues and Debugging Techniques
+ - Best Practices for Stability and Scalability
+ - Optimizing BGP Convergence and Performance
 
 ---
 

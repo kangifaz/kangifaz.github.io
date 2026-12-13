@@ -11,29 +11,29 @@ Welcome to the Layer 3 VPN Service documentation. Layer 3 VPNs leverage MPLS to 
 ## Key Topics Covered
 
 - **Introduction to Layer 3 VPN:**
-  - Basics of Layer 3 VPNs
-  - Benefits and Use Cases
-  - Layer 3 VPN versus Layer 2 VPN
+ - Basics of Layer 3 VPNs
+ - Benefits and Use Cases
+ - Layer 3 VPN versus Layer 2 VPN
 
 - **MPLS Layer 3 VPN Architecture:**
-  - Components: PE, CE, P Routers
-  - VPN Routing and Forwarding (VRF) Concepts
-  - MPLS and MP-BGP Role in Layer 3 VPN
+ - Components: PE, CE, P Routers
+ - VPN Routing and Forwarding (VRF) Concepts
+ - MPLS and MP-BGP Role in Layer 3 VPN
 
 - **Configuring Layer 3 VPN:**
-  - Basic VRF and Routing Configuration
-  - Route Distinguishers (RD) and Route Targets (RT)
-  - Configuring MP-BGP and PE-CE Protocols (OSPF, BGP, Static Routing)
+ - Basic VRF and Routing Configuration
+ - Route Distinguishers (RD) and Route Targets (RT)
+ - Configuring MP-BGP and PE-CE Protocols (OSPF, BGP, Static Routing)
 
 - **Advanced Layer 3 VPN Features:**
-  - Hub-and-Spoke Topology
-  - Extranet VPN
-  - Shared Service VPN Implementations
+ - Hub-and-Spoke Topology
+ - Extranet VPN
+ - Shared Service VPN Implementations
 
 - **Troubleshooting and Optimization:**
-  - Common Issues in Layer 3 VPNs
-  - Troubleshooting Techniques and Commands
-  - Best Practices for Scalability and Reliability
+ - Common Issues in Layer 3 VPNs
+ - Troubleshooting Techniques and Commands
+ - Best Practices for Scalability and Reliability
 
 ---
 

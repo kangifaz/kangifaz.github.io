@@ -11,30 +11,30 @@ Welcome to the Interior Gateway Protocol (IGP) documentation. This section provi
 ## Key Topics Covered
 
 - **Introduction to IGP:**
-  - Purpose and Importance of IGPs
-  - Difference between IGP and EGP
+ - Purpose and Importance of IGPs
+ - Difference between IGP and EGP
 
 - **Routing Information Protocol (RIP):**
-  - Overview and Operation
-  - RIP v1 vs. RIP v2
-  - Configuration Examples and Troubleshooting
+ - Overview and Operation
+ - RIP v1 vs. RIP v2
+ - Configuration Examples and Troubleshooting
 
 - **Open Shortest Path First (OSPF):**
-  - Fundamentals of OSPF
-  - OSPF Areas and Types (Backbone, Stub, NSSA)
-  - OSPF LSA Types and Route Calculation
-  - Practical Configuration Examples
+ - Fundamentals of OSPF
+ - OSPF Areas and Types (Backbone, Stub, NSSA)
+ - OSPF LSA Types and Route Calculation
+ - Practical Configuration Examples
 
 - **Intermediate System to Intermediate System (IS-IS):**
-  - IS-IS Protocol Fundamentals
-  - Comparison with OSPF
-  - Levels and Areas in IS-IS
-  - Configurations and Optimization Techniques
+ - IS-IS Protocol Fundamentals
+ - Comparison with OSPF
+ - Levels and Areas in IS-IS
+ - Configurations and Optimization Techniques
 
 - **Best Practices and Advanced Concepts:**
-  - IGP Scalability and Stability
-  - Route Redistribution and Filtering
-  - Troubleshooting Common IGP Issues
+ - IGP Scalability and Stability
+ - Route Redistribution and Filtering
+ - Troubleshooting Common IGP Issues
 
 ---
 
